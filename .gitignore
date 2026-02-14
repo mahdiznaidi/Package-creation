@@ -1,0 +1,36 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+.poetry-cache/
+.poetry-config/
+.virtualenv-app-data/
+
+# Poetry
+poetry.lock
+pypi.txt
+poetry.toml
+dist/
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Ruff
+.ruff_cache/
+
+# Sphinx build output
+docs/build/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+Untitled-1.py
+.pre-commit-cache/

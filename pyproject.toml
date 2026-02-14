@@ -1,0 +1,36 @@
+[tool.poetry]
+name = "package-creation-mahdiznaidi"
+version = "0.1.0"
+description = "TP4 - Package Python complet avec tests, lint, docs et CI."
+authors = ["Mehdi <mehdi@example.com>"]
+readme = "README.md"
+packages = [{ include = "package_creation_tutorial", from = "src" }]
+
+[tool.poetry.dependencies]
+python = ">=3.11,<3.13"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.4.0"
+pytest-cov = "^6.0.0"
+ruff = "^0.6.0"
+pre-commit = "^3.8.0"
+sphinx = "^7.4.0"
+sphinx-rtd-theme = "^2.0.0"
+ghp-import = "^2.1.0"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]
+
+[tool.poetry.scripts]
+demo-string-ops = "package_creation_tutorial.main:main"
+
+[build-system]
+requires = ["poetry-core>=1.9.0"]
+build-backend = "poetry.core.masonry.api"
