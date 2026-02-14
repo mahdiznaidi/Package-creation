@@ -2,7 +2,7 @@
 name = "package-creation-mahdiznaidi"
 version = "0.1.0"
 description = "TP4 - Package Python complet avec tests, lint, docs et CI."
-authors = ["Mehdi <mehdi@example.com>"]
+authors = ["Mehdi Znaidi <mahdiznaidi18@gmail.com>"]
 readme = "README.md"
 packages = [{ include = "package_creation_tutorial", from = "src" }]
 
